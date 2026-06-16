@@ -140,7 +140,7 @@ describe('AuthenticationOrchestrator', () => {
       await orchestrator.passwordRealm(parameters);
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'http://auth0.com/oauth/grant-type/password-realm',
           client_id: clientId,
@@ -188,7 +188,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           scope: 'openid profile email',
         }),
@@ -209,7 +209,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           scope: 'openid offline_access',
         }),
@@ -232,7 +232,7 @@ describe('AuthenticationOrchestrator', () => {
       await orchestrator.refreshToken(parameters);
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'refresh_token',
           client_id: clientId,
@@ -273,7 +273,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           scope: 'openid profile email',
         }),
@@ -292,7 +292,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           scope: 'openid offline_access',
         }),
@@ -414,7 +414,7 @@ describe('AuthenticationOrchestrator', () => {
           code: '123456',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             grant_type: 'http://auth0.com/oauth/grant-type/passwordless/otp',
             username: 'info@auth0.com',
@@ -435,7 +435,7 @@ describe('AuthenticationOrchestrator', () => {
           code: '123456',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             scope: 'openid profile email',
           }),
@@ -454,7 +454,7 @@ describe('AuthenticationOrchestrator', () => {
           scope: 'profile email',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             scope: 'openid profile email',
           }),
@@ -493,7 +493,7 @@ describe('AuthenticationOrchestrator', () => {
           code: '123456',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             grant_type: 'http://auth0.com/oauth/grant-type/passwordless/otp',
             username: '+15555555555',
@@ -514,7 +514,7 @@ describe('AuthenticationOrchestrator', () => {
           code: '123456',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             scope: 'openid profile email',
           }),
@@ -533,7 +533,7 @@ describe('AuthenticationOrchestrator', () => {
           scope: 'offline_access',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             scope: 'openid offline_access',
           }),
@@ -552,7 +552,7 @@ describe('AuthenticationOrchestrator', () => {
           scope: 'openid profile email',
         });
         expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-          '/oauth/token',
+          '/token',
           expect.objectContaining({
             scope: 'openid profile email',
           }),
@@ -574,7 +574,7 @@ describe('AuthenticationOrchestrator', () => {
         otp: '123456',
       });
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'http://auth0.com/oauth/grant-type/mfa-otp',
           mfa_token: 'mfa_token_123',
@@ -595,7 +595,7 @@ describe('AuthenticationOrchestrator', () => {
         bindingCode: '123',
       });
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'http://auth0.com/oauth/grant-type/mfa-oob',
           mfa_token: 'mfa_token_123',
@@ -616,7 +616,7 @@ describe('AuthenticationOrchestrator', () => {
         recoveryCode: 'recovery123',
       });
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'http://auth0.com/oauth/grant-type/mfa-recovery-code',
           mfa_token: 'mfa_token_123',
@@ -789,7 +789,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'authorization_code',
           client_id: clientId,
@@ -812,7 +812,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'urn:ietf:params:oauth:grant-type:token-exchange',
           client_id: clientId,
@@ -834,7 +834,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           scope: 'openid profile email',
         }),
@@ -854,7 +854,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           scope: 'openid profile email',
         }),
@@ -886,7 +886,7 @@ describe('AuthenticationOrchestrator', () => {
       await orchestrator.ssoExchange(parameters);
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'refresh_token',
           client_id: clientId,
@@ -935,7 +935,7 @@ describe('AuthenticationOrchestrator', () => {
       });
 
       expect(mockHttpClientInstance.post).toHaveBeenCalledWith(
-        '/oauth/token',
+        '/token',
         expect.objectContaining({
           grant_type: 'refresh_token',
           refresh_token: 'a refresh token',

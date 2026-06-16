@@ -132,7 +132,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -156,7 +156,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -180,7 +180,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -200,7 +200,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -262,7 +262,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -284,7 +284,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -303,7 +303,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -323,7 +323,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -344,7 +344,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
     };
     const { json, response } =
       await this.client.post<NativeCredentialsResponse>(
-        '/oauth/token',
+        '/token',
         body,
         headers
       );
@@ -474,7 +474,7 @@ export class AuthenticationOrchestrator implements IAuthenticationProvider {
       refresh_token: payload.refreshToken,
     };
     const { json, response } = await this.client.post<SSOCredentialsResponse>(
-      '/oauth/token',
+      '/token',
       body,
       headers
     );
